@@ -1,4 +1,4 @@
-# Welcome to the XO-1 wiki!
+# Welcome to my XO-1 wiki!
 
 This is just a small collection of tutorials, scripts and packages to run ["Debian"](http://www.debian.org) on your OLPC _XO-1_ laptop.
 I got mine via the ["Give One Get One"](http://wiki.laptop.org/go/Give_One_Get_One) program in 2007, one was sent to Mongolia and one was sent to Afghanistan. (Hence the hostnames "ulanbator" and "kabul")
@@ -9,8 +9,8 @@ There are different approaches to update your _XO-1_. The laptop has ~1GB intern
 
 This wiki is still work in progress, but it will cover topics like:
 
-* Update to the latest available firmware for your model [TBA]
-* Update to the latest version of Fedora/Sugar [TBA]
+* Update to the latest available firmware for your model _[TBA]_
+* Update to the latest version of Fedora/Sugar _[TBA]_
 * [Install Debian on a SD-Card](https://github.com/gitant83/XO-1/wiki/Debian-Jessie,-Kernel-and-SD-Card)
 * [Install custom Kernel](https://github.com/gitant83/XO-1/wiki/Debian-Jessie,-Kernel-and-SD-Card)
 * [Useful Software](https://github.com/gitant83/XO-1/wiki/Debian-Jessie,-Kernel-and-SD-Card)
