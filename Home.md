@@ -9,11 +9,11 @@ There are different approaches to update your _XO-1_. The laptop has ~1GB intern
 
 This wiki is still work in progress, but it will cover topics like:
 
-* Update to the latest available firmware for your model
-* Update to the latest version of Fedora/Sugar
-* Install Debian on a SD-Card
-* Install custom Kernel
-* Useful Software
+* Update to the latest available firmware for your model [TBA]
+* Update to the latest version of Fedora/Sugar [TBA]
+* [Install Debian on a SD-Card](https://github.com/gitant83/XO-1/wiki/Debian-Jessie,-Kernel-and-SD-Card)
+* [Install custom Kernel](https://github.com/gitant83/XO-1/wiki/Debian-Jessie,-Kernel-and-SD-Card)
+* [Useful Software](https://github.com/gitant83/XO-1/wiki/Debian-Jessie,-Kernel-and-SD-Card)
 * Having fun with the machine (pictures of the _XO-1_ in live action)
 
 Despite its [slow hardware](http://wiki.laptop.org/go/Hardware_specification) and age, the _XO-1_ is still capable of doing some basic tasks in a modern environment.
